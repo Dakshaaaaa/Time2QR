@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time2QR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="timer-container">
+        <h1>Time Tracker Pro⏳</h1>
+        
+        <div id="timer-view">
+            <div id="time-display">00:00:00</div>
+            
+            <div class="note-container">
+                <label for="session-note">Add a Note (Optional):</label>
+                <input type="text" id="session-note" placeholder="E.g. 30 min cardio & abs">
+            </div>
+
+            <div class="controls">
+                <button id="start-btn" class="control-btn">Start</button>
+                <button id="stop-btn" class="control-btn" disabled>Stop</button>
+                <button id="reset-btn" class="control-btn" disabled>Reset</button>
+            </div>
+        </div>
+
+        <div class="logged-sessions-container">
+            <h2>Logged Sessions</h2>
+            <button id="toggle-log-btn" class="control-btn toggle-btn">View Detailed Log (0)</button>
+            
+            <div id="daily-summary-container" class="daily-summary-box">
+                <h3>Today's Total: <span id="daily-total-time">00:00:00</span></h3>
+                <div id="daily-qr-code"></div>
+                <p class="daily-scan-text">Scan this code to save your full daily report.</p>
+                <button id="download-daily-qr-btn" class="control-btn download-btn">Download Daily QR</button>
+            </div>
+
+            <ul id="sessions-list" class="sessions-list">
+            </ul>
+        </div>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>
