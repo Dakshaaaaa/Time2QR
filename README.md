@@ -1,9 +1,9 @@
 # ⏳ Time2QR Tracker
 
 A sleek web app that combines a **Stopwatch** and **QR Code Generator** to help users track their productivity sessions and share them easily.  
-Whether you’re timing study sessions, workouts, or daily tasks — this app helps you **record, store, and share your progress** in one place.
+Whether you’re timing study sessions, workouts, or daily tasks this app helps you **record, store, and share your progress** in one place.
 
-## 🖼️ Preview
+## 📷 Preview
 
 ![Demo](time2qr_preview.gif)
 
